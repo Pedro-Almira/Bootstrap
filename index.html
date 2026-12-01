@@ -1,0 +1,344 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Maqueta responsive de Cisco Networking Academy creada con Bootstrap 5.">
+  <meta name="theme-color" content="#071b34">
+  <title>Cisco Networking Academy | Aprende tecnología</title>
+
+  <!-- Bootstrap 5.1.3: framework CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Bootstrap Icons -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#contenido">Saltar al contenido</a>
+
+  <!-- FILA 1 · Cabecera en tres zonas: menú, marca y herramientas -->
+  <header class="site-header">
+    <nav class="navbar navbar-expand-lg navbar-dark">
+      <div class="container-xl">
+        <div class="header-menu-zone">
+          <button class="navbar-toggler border-0 px-0" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Abrir menú">
+            <span class="navbar-toggler-icon"></span>
+            <span class="menu-word d-none d-sm-inline">MENÚ</span>
+          </button>
+        </div>
+
+        <a class="navbar-brand brand-lockup mx-auto" href="#inicio" aria-label="Cisco Networking Academy, inicio">
+          <span class="cisco-mark" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span>
+          <span class="brand-copy"><strong>cisco</strong><small>NETWORKING ACADEMY</small></span>
+        </a>
+
+        <div class="header-tools-zone d-flex align-items-center justify-content-end gap-3">
+          <a class="header-tool d-none d-md-inline-flex" href="#cursos"><i class="bi bi-search"></i><span>Buscar</span></a>
+          <a class="header-tool d-none d-md-inline-flex" href="#comunidad"><i class="bi bi-person-circle"></i><span>Acceder</span></a>
+          <a class="header-cta" href="#empieza">Empieza gratis <i class="bi bi-arrow-up-right"></i></a>
+        </div>
+
+        <div class="collapse navbar-collapse" id="mainNav">
+          <ul class="navbar-nav nav-panel ms-auto">
+            <li class="nav-item"><a class="nav-link" href="#aprende">Qué aprenderás</a></li>
+            <li class="nav-item"><a class="nav-link" href="#cursos">Cursos</a></li>
+            <li class="nav-item"><a class="nav-link" href="#carreras">Rutas profesionales</a></li>
+            <li class="nav-item"><a class="nav-link" href="#recursos">Recursos</a></li>
+            <li class="nav-item d-md-none"><a class="nav-link" href="#comunidad">Comunidad</a></li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main id="contenido">
+    <!-- FILA 2 · Hero de ancho completo con imagen superpuesta -->
+    <section class="hero-section" id="inicio" aria-labelledby="hero-title">
+      <img class="hero-image" src="https://www.cisco.com/content/dam/cisco-cdc/site/images/heroes/learn/training-netacad-hero-banner-3200x1312.jpg" alt="Estudiantes aprendiendo tecnología en un entorno digital" fetchpriority="high">
+      <div class="hero-shade"></div>
+      <div class="container-xl hero-content">
+        <p class="eyebrow eyebrow-light">CISCO NETWORKING ACADEMY</p>
+        <h1 id="hero-title">El futuro se<br><span>aprende hoy.</span></h1>
+        <p class="hero-lead">Desarrolla habilidades tecnológicas que abren puertas. Aprende a tu ritmo, conecta con nuevas oportunidades y crea algo extraordinario.</p>
+        <a class="btn btn-accent btn-lg" href="#cursos">Explora los cursos <i class="bi bi-arrow-right"></i></a>
+        <div class="hero-note"><span class="note-dot"></span> Formación online y gratuita para todos</div>
+      </div>
+      <a class="hero-scroll" href="#presentacion" aria-label="Desplazarse hacia abajo"><i class="bi bi-arrow-down"></i></a>
+    </section>
+
+    <!-- FILA 3 · Introducción a ancho completo -->
+    <section class="intro-band section-pad" id="presentacion">
+      <div class="container-xl text-center reveal">
+        <p class="eyebrow">APRENDE · PRACTICA · AVANZA</p>
+        <h2 class="display-heading">La tecnología cambia el mundo.<br><span>Tu talento puede impulsarlo.</span></h2>
+        <p class="section-intro mx-auto">Descubre cursos online creados por expertos, aprende competencias digitales muy demandadas y prepárate para dar el siguiente paso en tu carrera profesional.</p>
+      </div>
+    </section>
+
+    <!-- FILA 4 · Dos columnas: imagen + texto -->
+    <section class="split-section" id="aprende">
+      <div class="container-fluid px-0">
+        <div class="row g-0 align-items-stretch">
+          <div class="col-12 col-md-6 split-media reveal">
+            <img src="https://www.cisco.com/content/dam/cisco-cdc/site/images/photography/learn/544/netacad-networking-basics-course-544x306.jpg" alt="Profesional trabajando en un centro de datos" loading="lazy">
+          </div>
+          <div class="col-12 col-md-6 split-copy split-copy-light d-flex align-items-center reveal">
+            <div class="split-inner">
+              <p class="eyebrow">01 / CONOCIMIENTO PARA TODOS</p>
+              <h2>Aprende habilidades que te acompañarán toda la vida.</h2>
+              <p>Desde los fundamentos de las redes hasta la inteligencia artificial, encontrarás contenidos prácticos para empezar desde cero o ampliar lo que ya sabes.</p>
+              <a class="text-link" href="#cursos">Encuentra tu curso <i class="bi bi-arrow-up-right"></i></a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FILA 5 · Dos columnas invertidas: texto + imagen -->
+    <section class="split-section split-section-alt">
+      <div class="container-fluid px-0">
+        <div class="row g-0 align-items-stretch">
+          <div class="col-12 col-md-6 split-copy split-copy-blue d-flex align-items-center order-2 order-md-1 reveal">
+            <div class="split-inner">
+              <p class="eyebrow eyebrow-light">02 / APRENDE HACIENDO</p>
+              <h2>Convierte la curiosidad en experiencia.</h2>
+              <p>Practica con actividades, simulaciones y proyectos que te ayudan a entender cómo funciona la tecnología en el mundo real.</p>
+              <a class="text-link text-link-light" href="#recursos">Descubre cómo practicar <i class="bi bi-arrow-up-right"></i></a>
+            </div>
+          </div>
+          <div class="col-12 col-md-6 split-media order-1 order-md-2 reveal">
+            <img src="https://www.cisco.com/content/dam/cisco-cdc/site/images/photography/learn/544/netacad-intro-iot-course-544x306.jpg" alt="Profesionales trabajando con robótica y dispositivos conectados" loading="lazy">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FILA 6 · Dos columnas: imagen + texto -->
+    <section class="split-section">
+      <div class="container-fluid px-0">
+        <div class="row g-0 align-items-stretch">
+          <div class="col-12 col-md-6 split-media reveal">
+            <img src="https://www.cisco.com/content/dam/cisco-cdc/site/images/photography/learn/544/netacad-intro-ethical-hacker-course-544x306.jpg" alt="Estudiantes colaborando frente a una pantalla" loading="lazy">
+          </div>
+          <div class="col-12 col-md-6 split-copy split-copy-light d-flex align-items-center reveal">
+            <div class="split-inner">
+              <p class="eyebrow">03 / TU PRÓXIMO PASO</p>
+              <h2>Construye una carrera con propósito.</h2>
+              <p>Explora itinerarios orientados al empleo, adquiere confianza y descubre nuevas formas de contribuir a un mundo cada vez más conectado.</p>
+              <a class="text-link" href="#carreras">Explora las rutas profesionales <i class="bi bi-arrow-up-right"></i></a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FILA 7 · Banda a ancho completo -->
+    <section class="statement-band section-pad">
+      <div class="container-xl reveal">
+        <div class="row align-items-center gy-4">
+          <div class="col-12 col-lg-8">
+            <p class="eyebrow eyebrow-light">TU TALENTO NO TIENE LÍMITES</p>
+            <h2>Una comunidad global.<br>Millones de posibilidades.</h2>
+          </div>
+          <div class="col-12 col-lg-4 text-lg-end">
+            <a class="btn btn-outline-light btn-lg" href="#comunidad">Únete a la comunidad <i class="bi bi-arrow-right"></i></a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FILA 8 · Encabezado de cursos -->
+    <section class="courses-heading section-pad pb-4" id="cursos">
+      <div class="container-xl reveal">
+        <div class="row align-items-end gy-3">
+          <div class="col-12 col-lg-8">
+            <p class="eyebrow">ENCUENTRA TU CAMINO</p>
+            <h2 class="display-heading">¿Qué te gustaría <span>aprender?</span></h2>
+          </div>
+          <div class="col-12 col-lg-4">
+            <p class="section-intro mb-1">Empieza por una materia que te inspire. No necesitas experiencia previa.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FILA 9 · Grid de cursos: 3 columnas en escritorio, 1 en móvil -->
+    <section class="course-grid-section pb-5">
+      <div class="container-xl">
+        <div class="row g-4">
+          <div class="col-12 col-md-6 col-lg-4 reveal">
+            <article class="course-card h-100">
+              <img src="https://www.cisco.com/content/dam/cisco-cdc/site/images/photography/learn/544/netacad-intro-cybersecurity-course-544x306.jpg" alt="Introducción a la ciberseguridad" loading="lazy">
+              <div class="course-card-body"><span class="course-level">PRINCIPIANTE · 6 H</span><h3>Introducción a la ciberseguridad</h3><p>Conoce las amenazas digitales y aprende a proteger tu información y tus dispositivos.</p><a href="#recursos" class="course-link">Ver curso <i class="bi bi-arrow-up-right"></i></a></div>
+            </article>
+          </div>
+          <div class="col-12 col-md-6 col-lg-4 reveal">
+            <article class="course-card h-100">
+              <img src="https://www.cisco.com/content/dam/cisco-cdc/site/images/photography/learn/544/netacad-networking-basics-course-544x306.jpg" alt="Conceptos básicos de redes" loading="lazy">
+              <div class="course-card-body"><span class="course-level">PRINCIPIANTE · 22 H</span><h3>Conceptos básicos de redes</h3><p>Descubre cómo se conectan los dispositivos y cómo viaja la información por internet.</p><a href="#recursos" class="course-link">Ver curso <i class="bi bi-arrow-up-right"></i></a></div>
+            </article>
+          </div>
+          <div class="col-12 col-md-6 col-lg-4 reveal">
+            <article class="course-card h-100">
+              <img src="https://www.cisco.com/content/dam/cisco-cdc/site/images/photography/learn/544/netacad-intro-modern-ai-course-544x306.jpg" alt="Introducción a la inteligencia artificial" loading="lazy">
+              <div class="course-card-body"><span class="course-level">PRINCIPIANTE · 6 H</span><h3>Introducción a la IA moderna</h3><p>Explora los usos de la inteligencia artificial y aprende a formular mejores instrucciones.</p><a href="#recursos" class="course-link">Ver curso <i class="bi bi-arrow-up-right"></i></a></div>
+            </article>
+          </div>
+          <div class="col-12 col-md-6 col-lg-4 reveal">
+            <article class="course-card h-100">
+              <img src="https://www.cisco.com/content/dam/cisco-cdc/site/images/photography/learn/544/netacad-intro-data-science-course-544x306.jpg" alt="Introducción a la ciencia de datos" loading="lazy">
+              <div class="course-card-body"><span class="course-level">PRINCIPIANTE · 6 H</span><h3>Introducción a la ciencia de datos</h3><p>Aprende cómo los datos ayudan a resolver problemas y tomar decisiones.</p><a href="#recursos" class="course-link">Ver curso <i class="bi bi-arrow-up-right"></i></a></div>
+            </article>
+          </div>
+          <div class="col-12 col-md-6 col-lg-4 reveal">
+            <article class="course-card h-100">
+              <img src="https://www.cisco.com/content/dam/cisco-cdc/site/images/photography/learn/544/netacad-intro-iot-course-544x306.jpg" alt="Internet de las cosas y transformación digital" loading="lazy">
+              <div class="course-card-body"><span class="course-level">PRINCIPIANTE · 6 H</span><h3>Internet de las cosas</h3><p>Comprende cómo los objetos conectados están transformando industrias y ciudades.</p><a href="#recursos" class="course-link">Ver curso <i class="bi bi-arrow-up-right"></i></a></div>
+            </article>
+          </div>
+          <div class="col-12 col-md-6 col-lg-4 reveal">
+            <article class="course-card h-100">
+              <img src="https://www.cisco.com/content/dam/cisco-cdc/site/images/photography/learn/544/netacad-intro-ethical-hacker-course-544x306.jpg" alt="Curso de hacker ético" loading="lazy">
+              <div class="course-card-body"><span class="course-level">INTERMEDIO · 70 H</span><h3>Hacker ético</h3><p>Aprende a detectar vulnerabilidades y a pensar como un profesional de seguridad.</p><a href="#recursos" class="course-link">Ver curso <i class="bi bi-arrow-up-right"></i></a></div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FILA 10 · Bloque de ancho completo -->
+    <section class="wide-feature section-pad">
+      <div class="container-xl reveal">
+        <div class="row justify-content-center text-center">
+          <div class="col-12 col-lg-9">
+            <p class="eyebrow">APRENDIZAJE FLEXIBLE</p>
+            <h2 class="display-heading">Tu ritmo. Tus objetivos.<br><span>Tu futuro.</span></h2>
+            <p class="section-intro mx-auto">Aprende desde cualquier lugar y combina tus estudios con tu día a día. Da un paso pequeño hoy y construye grandes oportunidades mañana.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FILA 11 · Dos columnas de rutas profesionales -->
+    <section class="pathways-section section-pad pt-0" id="carreras">
+      <div class="container-xl">
+        <div class="row g-4">
+          <div class="col-12 col-md-6 reveal">
+            <article class="path-card path-card-dark h-100">
+              <span class="path-number">RUTA 01</span><i class="bi bi-router path-icon" aria-hidden="true"></i>
+              <h3>Conviértete en técnico de redes</h3>
+              <p>Aprende a instalar, mantener y resolver problemas en redes que mantienen el mundo conectado.</p>
+              <a href="#empieza" class="text-link text-link-light">Descubre la ruta <i class="bi bi-arrow-up-right"></i></a>
+            </article>
+          </div>
+          <div class="col-12 col-md-6 reveal">
+            <article class="path-card path-card-pale h-100">
+              <span class="path-number">RUTA 02</span><i class="bi bi-shield-lock path-icon" aria-hidden="true"></i>
+              <h3>Conviértete en analista junior de ciberseguridad</h3>
+              <p>Desarrolla las capacidades necesarias para identificar riesgos y defender sistemas digitales.</p>
+              <a href="#empieza" class="text-link">Descubre la ruta <i class="bi bi-arrow-up-right"></i></a>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FILA 12 · Cuatro imágenes responsive con Bootstrap Collapse -->
+    <section class="resource-section section-pad" id="recursos">
+      <div class="container-xl">
+        <div class="resource-heading reveal">
+          <p class="eyebrow">MÁS QUE UN CURSO</p>
+          <h2 class="display-heading">Herramientas para <span>seguir avanzando.</span></h2>
+          <p class="section-intro">Pulsa cada imagen para descubrir cómo puede ayudarte.</p>
+        </div>
+        <div class="row g-3 resource-grid">
+          <div class="col-12 col-md-6 col-lg-3 reveal">
+            <article class="resource-card">
+              <button class="resource-trigger" type="button" data-bs-toggle="collapse" data-bs-target="#resourceOne" aria-expanded="false" aria-controls="resourceOne">
+                <img src="https://www.cisco.com/content/dam/cisco-cdc/site/images/photography/learn/544/netacad-intro-python-essentials-course-544x306.jpg" alt="Aprendizaje de programación con Python" loading="lazy">
+                <span class="resource-overlay"><span>Programación</span><i class="bi bi-plus-circle"></i></span>
+              </button>
+              <div class="collapse resource-detail" id="resourceOne"><p>Da tus primeros pasos en programación y aprende a resolver problemas con código.</p><a href="https://www.netacad.com/" target="_blank" rel="noopener">Explorar NetAcad <i class="bi bi-arrow-up-right"></i></a></div>
+            </article>
+          </div>
+          <div class="col-12 col-md-6 col-lg-3 reveal">
+            <article class="resource-card">
+              <button class="resource-trigger" type="button" data-bs-toggle="collapse" data-bs-target="#resourceTwo" aria-expanded="false" aria-controls="resourceTwo">
+                <img src="https://www.cisco.com/content/dam/cisco-cdc/site/images/photography/learn/544/netacad-intro-ethical-hacker-course-544x306.jpg" alt="Trabajo en equipo y ciberseguridad" loading="lazy">
+                <span class="resource-overlay"><span>Ciberseguridad</span><i class="bi bi-plus-circle"></i></span>
+              </button>
+              <div class="collapse resource-detail" id="resourceTwo"><p>Conoce los principios de la seguridad digital y aprende a reconocer riesgos.</p><a href="https://www.netacad.com/" target="_blank" rel="noopener">Explorar NetAcad <i class="bi bi-arrow-up-right"></i></a></div>
+            </article>
+          </div>
+          <div class="col-12 col-md-6 col-lg-3 reveal">
+            <article class="resource-card">
+              <button class="resource-trigger" type="button" data-bs-toggle="collapse" data-bs-target="#resourceThree" aria-expanded="false" aria-controls="resourceThree">
+                <img src="https://www.cisco.com/content/dam/cisco-cdc/site/images/photography/learn/544/netacad-intro-iot-course-544x306.jpg" alt="Robótica y dispositivos conectados" loading="lazy">
+                <span class="resource-overlay"><span>Internet de las cosas</span><i class="bi bi-plus-circle"></i></span>
+              </button>
+              <div class="collapse resource-detail" id="resourceThree"><p>Descubre cómo los sensores, las redes y los dispositivos inteligentes se conectan.</p><a href="https://www.netacad.com/" target="_blank" rel="noopener">Explorar NetAcad <i class="bi bi-arrow-up-right"></i></a></div>
+            </article>
+          </div>
+          <div class="col-12 col-md-6 col-lg-3 reveal">
+            <article class="resource-card">
+              <button class="resource-trigger" type="button" data-bs-toggle="collapse" data-bs-target="#resourceFour" aria-expanded="false" aria-controls="resourceFour">
+                <img src="https://www.cisco.com/content/dam/cisco-cdc/site/images/photography/learn/544/netacad-navigate-job-market-with-confidence-544x306.jpg" alt="Preparación para el mercado laboral tecnológico" loading="lazy">
+                <span class="resource-overlay"><span>Empleabilidad</span><i class="bi bi-plus-circle"></i></span>
+              </button>
+              <div class="collapse resource-detail" id="resourceFour"><p>Prepara tu currículum, practica entrevistas y organiza tus próximos objetivos profesionales.</p><a href="https://www.netacad.com/" target="_blank" rel="noopener">Explorar NetAcad <i class="bi bi-arrow-up-right"></i></a></div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FILA 13 · Pie: redes en horizontal en escritorio y accordion en móvil -->
+    <footer class="site-footer" id="comunidad">
+      <div class="container-xl">
+        <div class="footer-main row gy-4 align-items-start">
+          <div class="col-12 col-lg-5">
+            <a class="footer-brand" href="#inicio"><span class="cisco-mark" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span><strong>cisco</strong></a>
+            <p class="footer-tagline">Conecta con el conocimiento.<br>Construye lo que viene.</p>
+          </div>
+          <div class="col-12 col-lg-7">
+            <!-- Escritorio: enlaces directos -->
+            <div class="social-desktop d-none d-md-flex justify-content-lg-end gap-3">
+              <a href="https://www.facebook.com/CiscoNetworkingAcademy/" aria-label="Facebook" target="_blank" rel="noopener"><i class="bi bi-facebook"></i></a>
+              <a href="https://www.instagram.com/cisconetworkingacademy/" aria-label="Instagram" target="_blank" rel="noopener"><i class="bi bi-instagram"></i></a>
+              <a href="https://www.linkedin.com/school/cisco-networking-academy/" aria-label="LinkedIn" target="_blank" rel="noopener"><i class="bi bi-linkedin"></i></a>
+              <a href="https://www.youtube.com/user/cisconetworkingacademy" aria-label="YouTube" target="_blank" rel="noopener"><i class="bi bi-youtube"></i></a>
+            </div>
+            <!-- Móvil: mismos enlaces dentro de un Accordion Bootstrap -->
+            <div class="accordion social-accordion d-md-none" id="socialAccordion">
+              <div class="accordion-item">
+                <h2 class="accordion-header" id="socialHeading">
+                  <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#socialLinks" aria-expanded="false" aria-controls="socialLinks">Síguenos en redes sociales</button>
+                </h2>
+                <div id="socialLinks" class="accordion-collapse collapse" aria-labelledby="socialHeading" data-bs-parent="#socialAccordion">
+                  <div class="accordion-body social-mobile-links">
+                    <a href="https://www.facebook.com/CiscoNetworkingAcademy/" target="_blank" rel="noopener"><i class="bi bi-facebook"></i> Facebook</a>
+                    <a href="https://www.instagram.com/cisconetworkingacademy/" target="_blank" rel="noopener"><i class="bi bi-instagram"></i> Instagram</a>
+                    <a href="https://www.linkedin.com/school/cisco-networking-academy/" target="_blank" rel="noopener"><i class="bi bi-linkedin"></i> LinkedIn</a>
+                    <a href="https://www.youtube.com/user/cisconetworkingacademy" target="_blank" rel="noopener"><i class="bi bi-youtube"></i> YouTube</a>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="footer-bottom d-flex flex-column flex-md-row justify-content-between gap-2">
+          <span>© 2026 Maqueta educativa · Proyecto académico</span>
+          <span>Diseño inspirado en <a href="https://www.cisco.com/c/m/en_sg/partners/cisco-networking-academy/index.html" target="_blank" rel="noopener">Cisco Networking Academy</a></span>
+        </div>
+      </div>
+    </footer>
+
+    <!-- CTA flotante inferior -->
+    <div class="bottom-cta" id="empieza"><a href="https://www.netacad.com/" target="_blank" rel="noopener">Empieza a aprender gratis <i class="bi bi-arrow-up-right"></i></a></div>
+  </main>
+
+  <!-- Bootstrap JS Bundle: incluye Popper y activa navbar, collapse y accordion -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
